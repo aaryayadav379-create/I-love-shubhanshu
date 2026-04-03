@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}.slide { position: absolute; text-align: center; color: white; opacity: 0; transform: scale(0.8); transition: all 0.8s ease; }
+
+.slide.active { opacity: 1; transform: scale(1); }
+
+h1 { font-size: 2em; animation: fadeIn 2s ease; }
+
+.emoji { font-size: 2.5em; margin-top: 10px; animation: zoom 1.5s ease; }
+
+button { position: fixed; bottom: 30px; padding: 12px 20px; font-size: 16px; border: none; border-radius: 20px; background: white; color: #ff6f91; cursor: pointer; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+@keyframes zoom { 0% { transform: scale(0.5); } 50% { transform: scale(1.3); } 100% { transform: scale(1); } }
+
+</style>
+</head>
+<body><div class="slide active">
+  <h1>Who is this??</h1>
+  <div class="emoji">🧐🔎</div>
+</div><div class="slide">
+  <h1>Oh it is my cutie pie ❤️</h1>
+  <div class="emoji">😁✨💝</div>
+</div><div class="slide">
+  <h1>Welcome back babe 🔙 😘</h1>
+</div><div class="slide">
+  <h1>I just wanted to tell you something 😉</h1>
+</div><div class="slide">
+  <h1>Actually it is a secret 🤫<br>Don't tell anyone</h1>
+</div><div class="slide">
+  <h1>Actually..... I wanted to tell you...... 🫣😊</h1>
+</div><div class="slide">
+  <h1>That.... I love you sooooooooooooooooooooooooooo much babe 💓💗✨💝💖</h1>
+</div><div class="slide">
+  <h1>I will always be there with you no matter what the circumstances are. I promise 🤝 😘</h1>
+</div><div class="slide">
+  <h1>I will always be there with you Shubhanshu take care of yourself 🫂🤗</h1>
+</div><div class="slide">
+  <h1>🤗</h1>
+  <h1>Good night babe, jaldise thik ho jao ❤️<br>I love you sooooooo much</h1>
+</div><button onclick="nextSlide()">Next ➡️</button>
+
+<script>
+let slides = document.querySelectorAll('.slide');
+let current = 0;
+
+function nextSlide() {
+  slides[current].classList.remove('active');
+  current++;
+  if (current >= slides.length) current = slides.length - 1;
+  slides[current].classList.add('active');
+}
+</script></body>
+</html>
